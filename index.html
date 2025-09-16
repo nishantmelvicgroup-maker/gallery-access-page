@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Gallery Access</title>
+</head>
+
+<body>
+    <h1>Welcome to Our Gallery</h1>
+    <p>Please tick the checkbox below to proceed:</p>
+
+    <label>
+        <input type="checkbox" id="acceptTerms"> I agree to view the gallery
+    </label>
+
+    <br><br>
+
+    <button id="nextPageBtn" disabled>Go to Gallery</button>
+
+    <script>
+        const checkbox = document.getElementById('acceptTerms');
+        const button = document.getElementById('nextPageBtn');
+
+        checkbox.addEventListener('change', function () {
+            button.disabled = !this.checked;
+        });
+
+        button.addEventListener('click', function () {
+            window.location.href = 'https://your-smugmug-gallery-url.com';  // Replace this URL
+        });
+    </script>
+</body>
+
+</html>
